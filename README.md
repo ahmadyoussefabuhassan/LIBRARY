@@ -1,80 +1,41 @@
-# Library Console Application
+<h1 align="left">📚 Library Management System</h1>
 
-![C#](https://img.shields.io/badge/C%23-Console-239120?style=for-the-badge&logo=csharp)
-![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4?style=for-the-badge&logo=dotnet)
+###
 
-A C# console application targeting **.NET Framework 4.7.2**. The program presents a menu for Manager, Accountant, Customer and Exit workflows.
+<h2 align="left">🚀 Introduction</h2>
 
-## 📌 Table of Contents
-- [Overview](#-overview)
-- [Features](#-features)
-- [Project Structure](#-project-structure)
-- [Technology](#-technology)
-- [Build and Run](#-build-and-run)
-- [Dependency Limitation](#-dependency-limitation)
-- [Security Notes](#-security-notes)
+###
 
-## 🎯 Overview
+<p align="left">Welcome! This is the **very first project** in my coding journey.<br>I created this simple **Library Management System** to practice logic and understand the basics of programming. The main goal of this project is to simulate how a library works, allowing users to manage books easily via a console interface.</p>
 
-The application starts in Program.Main and displays a console menu. The Manager and Accountant login paths call Class1.LogIn from the external POST namespace. Customer, manager and accountant workflows are separated into their own classes.
+###
 
-## ✨ Features
+<h2 align="left">🛠️ What I Used</h2>
 
-| Menu Option | Responsibility |
-|---|---|
-| Manager | Manager workflow in MANAGER.cs. |
-| Accountant | Accountant workflow in ACCOUNTANT.cs. |
-| Customer | Customer workflow in CUSTOMER.cs. |
-| Exit | Closes the menu loop. |
+###
 
-## 🗂️ Project Structure
+<p align="left">In this project, I used [#C].<br> I applied several fundamental concepts such as Variables to store data, Loops and Conditions to create the menu and control the flow, and Functions to organize the code and make it clean.</p>
 
-| File | Purpose |
-|---|---|
-| Program.cs | Main menu and workflow selection. |
-| MANAGER.cs | Manager operations. |
-| ACCOUNTANT.cs | Accountant operations. |
-| CUSTOMER.cs | Customer operations. |
-| MODEL.cs | Shared model and login values. |
-| App.config | Application configuration. |
+###
 
-## 🧰 Technology
+<h2 align="left">💻 How to Run</h2>
 
-| Category | Technology |
-|---|---|
-| Language | C# |
-| Project Type | Console application |
-| Target | .NET Framework 4.7.2 |
-| IDE / Build | Visual Studio, MSBuild |
-| External Dependency | POST.dll |
+###
 
-## 🚀 Build and Run
+<p align="left">To try this project:<br>- First, download or clone the repository to your computer.<br>- Second, open the project folder in your code editor.<br>- Finally, run the main file to start the application.</p>
 
-### Requirements
-- Windows
-- Visual Studio with .NET Framework 4.7.2 targeting pack
-- Compatible build of the external POST.dll
+###
 
-### Steps
-1. Clone the repository:
-   ~~~bash
-   git clone https://github.com/ahmadyoussefabuhassan/LIBRARY.git
-   cd LIBRARY
-   ~~~
-2. Open LIBRARY.sln in Visual Studio.
-3. Ensure the external assembly dependency is available at the path expected by the project.
-4. Build the solution and run the LIBRARY console project.
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original-wordmark.svg" height="40" alt="dot-net logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" height="40" alt="github logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
+</div>
 
-## ⚠️ Dependency Limitation
-
-The project file references POST.dll using a relative path outside the repository: ../../POST/POST/bin/Debug/POST.dll. That assembly is not included in this repository. Therefore, a fresh clone is not self-contained and may fail to build until the dependency is provided or replaced.
-
-## 🔐 Security Notes
-
-- The current program and MODEL class contain hard-coded login-related values. Treat them as learning/demo data only.
-- Do not reuse hard-coded credentials for real users.
-- A future improvement would be to move authentication to a dedicated service and store only securely hashed passwords.
-
----
-
-**Maintainer:** Ahmad Youssef Abu Hassan
+###
