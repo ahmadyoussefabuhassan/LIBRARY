@@ -1,30 +1,80 @@
 # Library Console Application
 
-This is a C# console application targeting **.NET Framework 4.7.2**. The program presents a menu for Manager, Accountant, Customer and Exit workflows.
+![C#](https://img.shields.io/badge/C%23-Console-239120?style=for-the-badge&logo=csharp)
+![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4?style=for-the-badge&logo=dotnet)
 
-## What the code currently does
-- Starts a console menu from Program.Main.
-- Manager and Accountant login flows call methods on the external POST namespace (Class1.LogIn).
-- Customer, manager and accountant workflows are implemented in separate classes.
-- Shared data and login values are held in the MODEL class.
+A C# console application targeting **.NET Framework 4.7.2**. The program presents a menu for Manager, Accountant, Customer and Exit workflows.
 
-## Technology
-- C#, .NET Framework 4.7.2
-- Visual Studio / MSBuild
-- External POST.dll dependency
+## 📌 Table of Contents
+- [Overview](#-overview)
+- [Features](#-features)
+- [Project Structure](#-project-structure)
+- [Technology](#-technology)
+- [Build and Run](#-build-and-run)
+- [Dependency Limitation](#-dependency-limitation)
+- [Security Notes](#-security-notes)
 
-## Important build limitation
-The project file references POST.dll through a relative path outside this repository: `..\..\POST\POST\bin\Debug\POST.dll`. That dependency is not included in this repository. As a result, a fresh clone may fail to build until the required compatible assembly is supplied at that path or the dependency is replaced. Do not assume the project is independently runnable from this repository alone.
+## 🎯 Overview
 
-## Build
-1. Use Windows and Visual Studio with the .NET Framework 4.7.2 targeting pack.
-2. Clone this repository and open LIBRARY.sln.
-3. Provide the compatible POST.dll dependency at the referenced path, or update the project reference to a valid local dependency.
-4. Build the LIBRARY project and run the console application.
+The application starts in Program.Main and displays a console menu. The Manager and Accountant login paths call Class1.LogIn from the external POST namespace. Customer, manager and accountant workflows are separated into their own classes.
 
-## Security note
-Review the hard-coded login flow and MODEL values before using this as anything other than a learning exercise. Never use hard-coded credentials for real users.
+## ✨ Features
+
+| Menu Option | Responsibility |
+|---|---|
+| Manager | Manager workflow in MANAGER.cs. |
+| Accountant | Accountant workflow in ACCOUNTANT.cs. |
+| Customer | Customer workflow in CUSTOMER.cs. |
+| Exit | Closes the menu loop. |
+
+## 🗂️ Project Structure
+
+| File | Purpose |
+|---|---|
+| Program.cs | Main menu and workflow selection. |
+| MANAGER.cs | Manager operations. |
+| ACCOUNTANT.cs | Accountant operations. |
+| CUSTOMER.cs | Customer operations. |
+| MODEL.cs | Shared model and login values. |
+| App.config | Application configuration. |
+
+## 🧰 Technology
+
+| Category | Technology |
+|---|---|
+| Language | C# |
+| Project Type | Console application |
+| Target | .NET Framework 4.7.2 |
+| IDE / Build | Visual Studio, MSBuild |
+| External Dependency | POST.dll |
+
+## 🚀 Build and Run
+
+### Requirements
+- Windows
+- Visual Studio with .NET Framework 4.7.2 targeting pack
+- Compatible build of the external POST.dll
+
+### Steps
+1. Clone the repository:
+   ~~~bash
+   git clone https://github.com/ahmadyoussefabuhassan/LIBRARY.git
+   cd LIBRARY
+   ~~~
+2. Open LIBRARY.sln in Visual Studio.
+3. Ensure the external assembly dependency is available at the path expected by the project.
+4. Build the solution and run the LIBRARY console project.
+
+## ⚠️ Dependency Limitation
+
+The project file references POST.dll using a relative path outside the repository: ../../POST/POST/bin/Debug/POST.dll. That assembly is not included in this repository. Therefore, a fresh clone is not self-contained and may fail to build until the dependency is provided or replaced.
+
+## 🔐 Security Notes
+
+- The current program and MODEL class contain hard-coded login-related values. Treat them as learning/demo data only.
+- Do not reuse hard-coded credentials for real users.
+- A future improvement would be to move authentication to a dedicated service and store only securely hashed passwords.
 
 ---
 
-Maintainer: Ahmad Youssef Abu Hassan.
+**Maintainer:** Ahmad Youssef Abu Hassan
