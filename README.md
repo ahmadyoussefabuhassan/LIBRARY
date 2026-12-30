@@ -1,41 +1,26 @@
-<h1 align="left">📚 Library Management System</h1>
+# Library Management System
 
-###
+A beginner-friendly C# console project created to practice programming fundamentals by modeling a simple library workflow.
 
-<h2 align="left">🚀 Introduction</h2>
+## Project Goals
+- Practice variables and basic data types.
+- Use conditions and loops to build a menu-driven console flow.
+- Organize logic into reusable functions.
+- Model simple book-management operations.
 
-###
+## Technology
+- C#
+- .NET / Visual Studio
 
-<p align="left">Welcome! This is the **very first project** in my coding journey.<br>I created this simple **Library Management System** to practice logic and understand the basics of programming. The main goal of this project is to simulate how a library works, allowing users to manage books easily via a console interface.</p>
+## Run the Project
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ahmadyoussefabuhassan/LIBRARY.git
+   ```
+2. Open the project or solution in Visual Studio.
+3. Set the console project as the startup project and run it.
 
-###
+This is an early learning project and represents an initial step in my C# development journey.
 
-<h2 align="left">🛠️ What I Used</h2>
-
-###
-
-<p align="left">In this project, I used [#C].<br> I applied several fundamental concepts such as Variables to store data, Loops and Conditions to create the menu and control the flow, and Functions to organize the code and make it clean.</p>
-
-###
-
-<h2 align="left">💻 How to Run</h2>
-
-###
-
-<p align="left">To try this project:<br>- First, download or clone the repository to your computer.<br>- Second, open the project folder in your code editor.<br>- Finally, run the main file to start the application.</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original-wordmark.svg" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-</div>
-
-###
+---
+Author: Ahmad Youssef Abu Hassan.
